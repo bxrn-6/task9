@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"> 
+    <style>
+    .back-btn {
+    background: #9aa0a6;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+    </style>
+</head>
+<body>
+    <body class="bg-light">
+
+<div class="container mt-5">
+  <div class="card shadow p-4">
+    
+    <span class="badge bg-primary mb-2">Level 6</span>
+    <h2 class="fw-bold">Conditionals: Pick the Correct Door</h2>
+    <p class="text-muted">Click a door. Only one is correct. Use <strong>if/else</strong>.</p>
+
+
+    <div class="row text-center my-3">
+      <div class="col-md-4 mb-2">
+        <button class="btn btn-success w-100" onclick="checkDoor(1)">
+          🚪 Door 1
+        </button>
+      </div>
+      <div class="col-md-4 mb-2">
+        <button class="btn btn-warning w-100" onclick="checkDoor(2)">
+          🚪 Door 2
+        </button>
+      </div>
+      <div class="col-md-4 mb-2">
+        <button class="btn btn-danger w-100" onclick="checkDoor(3)">
+          🚪 Door 3
+        </button>
+      </div>
+    </div>
+
+    <div id="result" class="alert alert-secondary text-center">
+      Choose a door to see the result.
+    </div>
+
+    <div class="d-flex justify-content-between mt-3">
+       <a href="level5.html"><button class="back-btn " >Back</button></a>
+      <button class="btn btn-dark" onclick="restartGame()">⟳ Restart (Level 1)</button>
+    </div>
+
+  </div>
+</div>   
+<div>
+    <script src="l6js.js"></script>
+</div>
+</body>
+</html>
